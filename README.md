@@ -15,9 +15,9 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="About me"/>
 
-<img src="./assets/terminal.svg" width="100%" alt="Vaishnav Shalikumar, third-year B.Tech CSE at Sree Buddha College of Engineering, Pattoor"/>
+<img src="./assets/terminal.svg" width="100%" alt="Vaishnav Shalikumar, final-year B.Tech CSE at Sree Buddha College of Engineering, Pattoor"/>
 
-I'm a third-year Computer Science Engineering student at **Sree Buddha College of Engineering, Pattoor**, building software people can actually use. That usually means a full stack web app, a carefully designed interface, and a bit of AI or security thinking underneath. Outside coursework I join hackathons, lead creative and marketing work in student communities, and keep learning in public.
+I'm a final-year Computer Science Engineering student at **Sree Buddha College of Engineering, Pattoor**, building software people can actually use. That usually means a full stack web app, a carefully designed interface, and a bit of AI or security thinking underneath. Outside coursework I join hackathons, lead creative and marketing work in student communities, and keep learning in public.
 
 | Full stack apps | Interfaces | AI-assisted tools | Security projects |
 |:---:|:---:|:---:|:---:|
